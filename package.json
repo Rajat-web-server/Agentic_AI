@@ -6,11 +6,12 @@
   "author": "",
   "type": "module",
   "main": "index.js",
-    "scripts": {
+  "scripts": {
     "dev": "node --watch index.js"
   },
   "dependencies": {
     "@openai/agents": "^0.24.0",
+    "axios": "^1.22.0",
     "dotenv": "^18.0.10",
     "zod": "^4.6.7"
   }
